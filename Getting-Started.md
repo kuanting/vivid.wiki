@@ -4,6 +4,7 @@ VIVID supports four characters: AirSim Drone, Vivid Drone, Vivid Robot and AirSi
 ![Four Characters](https://github.com/kuanting/vivid/blob/master/images/four_characters.png)
 
 The default character is Vivid Drone, which supports AirSim functions as well as additional APIs for deep reinforcement learning. The flight behavior is simplified. The manual controls are listed below:
+
 | Control | Key |
 |---------|-----|
 |Help Menu | F1 |
