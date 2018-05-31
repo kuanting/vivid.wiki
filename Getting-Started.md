@@ -17,6 +17,7 @@ The default character is Vivid Drone, which supports AirSim functions as well as
 
 
 Press `Esc`, the Vivid menu will appear:
+
 ![VIVID Main Menu](https://github.com/kuanting/vivid/blob/master/images/vivid_menu.png)
 
 The default port of Vivid Drone is 16612. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at local folder. To change API port, one need toadd the following paragraph in the JSON file
