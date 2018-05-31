@@ -5,9 +5,9 @@ VIVID supports four characters: AirSim Drone, Vivid Drone, Vivid Robot and AirSi
 
 The default character is Vivid Drone, which supports AirSim functions as well as additional APIs for deep reinforcement learning. The flight behavior is simplified. The manual controls are listed below:
 
-| Control | Key |
+| Key | Function |
 |---------|-----|
-|Help Menu | F1 |
+|Esc | Vivid Menu |
 |W S A D </br> ↑ ↓ ← → | Fly in X-Y plane |  
 |Space / Ctrl </br> PageUp / PageDown	|Fly Up / Down  |
 |Q / E				|(Left / Right ) yaw rotation |  
