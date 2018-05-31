@@ -8,8 +8,8 @@ The default character is Vivid Drone, which supports AirSim functions as well as
 | Key | Function |
 |---------|-----|
 |Esc | Vivid Menu |
-|W S A D </br> ↑ ↓ ← → | Fly in X-Y plane |  
-|Space / Ctrl </br> PageUp / PageDown	|Fly Up / Down  |
+|W S A D <br/> ↑ ↓ ← → | Fly in X-Y plane |  
+|Space / Ctrl |Fly Up / Down  |
 |Q / E				|(Left / Right ) yaw rotation |  
 |Alt + P			| Take screenshot |
 
