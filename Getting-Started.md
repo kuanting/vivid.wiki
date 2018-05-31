@@ -28,11 +28,11 @@ The default port of Vivid Drone is 16612. The port can be configured in `Config/
 
 VIVID provides additional API for deep reinforcement learning:
 
-| | API Function | | Description |
-|-|--------------|-|-------------|
-| bool | isHit | | |
-| void | resetLocation  | | |
-| void | setLocation | (float x, float y, float z) | |
-| bool | moveByDistance | (float dx, float dy, float dz) |  |
-| bool | turnByDegree | (float degree)   |  |  
-| bool | createMapObject | (int obj_type, float x, float y, float z) |  |
+|      | API Name       | Parameters                    | Description |
+|------|----------------|-------------------------------|-------------|
+| bool | isHit          |                               | Return if the vehicle has hit something |
+| void | resetLocation  |                               | Reset vehicle to the default spawn location in a map |
+| void | setLocation    | (float x, float y, float z)   | Set vehicle to specific location  |
+| bool | moveByDistance | (float dx, float dy, float dz)| Move vehicle by specific distance |
+| bool | turnByDegree   | (float degree)                | Turn vehicle by degree on Yaw axis |  
+| bool | createMapObject| (int obj_type, float x, float y, float z) | Spawn a object at specific location. The objects are 0: chair, 1: table, 2: door, 3: dresser, 4: stairs |
