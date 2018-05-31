@@ -28,10 +28,10 @@ The default port of Vivid Drone is 16612. The port can be configured in `Config/
 
 VIVID provides additional API for deep reinforcement learning:
 
-| API Function | Description |
-|--------------|-------------|
-| bool | isHit | |
-| void | resetLocation  | |
+| | API Function | | Description |
+|-|--------------|-|-------------|
+| bool | isHit | | |
+| void | resetLocation  | | |
 | void | setLocation | (float x, float y, float z) | |
 | bool | moveByDistance | (float dx, float dy, float dz) |  |
 | bool | turnByDegree | (float degree)   |  |  
