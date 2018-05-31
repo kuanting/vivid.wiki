@@ -30,9 +30,9 @@ VIVID provides additional API for deep reinforcement learning:
 
 | API Function | Description |
 |--------------|-------------|
-| bool isHit() | |
-| void resetLocation()  | |
-| void setLocation(float x, float y, float z) | |
-| bool moveByDistance(float dx, float dy, float dz) |  |
-| bool turnByDegree(float degree)   |  |  
-| bool createMapObject(int obj_type, float x, float y, float z) |  |
+| bool | isHit | |
+| void | resetLocation  | |
+| void | setLocation | (float x, float y, float z) | |
+| bool | moveByDistance | (float dx, float dy, float dz) |  |
+| bool | turnByDegree | (float degree)   |  |  
+| bool | createMapObject | (int obj_type, float x, float y, float z) |  |
