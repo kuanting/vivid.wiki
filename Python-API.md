@@ -17,7 +17,7 @@ The source code of `random_fly.py` is listed below. First we use `VividClient` t
 
 Then we use `moveByDistance()` fly our drone, `isHit()` to check if the drone has hit a obstacle, and `turnByDegree()` to make random turns when we hit a obstacle.
 
-```
+```python
 from VividClient import *
 import random
 import time
