@@ -20,7 +20,7 @@ Press `Esc`, the Vivid menu will appear:
 
 ![VIVID Main Menu](https://github.com/kuanting/vivid/blob/master/images/vivid_menu.png)
 
-The default port of Vivid Drone is `16612`. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at local folder. To change the API server port, one needs to add the following paragraph in the JSON file
+The default port of Vivid Drone is `16612`. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at local folder. To change the API server port, one needs to add the following paragraph in the `settings.json`file
 
 ```
 "VividDrone": {
@@ -38,3 +38,10 @@ VIVID provides additional API for deep reinforcement learning:
 | bool | moveByDistance | (float dx, float dy, float dz)| Move vehicle by specific distance |
 | bool | turnByDegree   | (float degree)                | Turn vehicle by degree on Yaw axis |  
 | bool | createMapObject| (int obj_type, float x, float y, float z) | Spawn a object at specific location. The objects are 0: chair, 1: table, 2: door, 3: dresser, 4: stairs |
+
+Let's select a scene by pressing a button on menu. Press the `Small Office` button and the environment will be loaded shortly:
+![Drone in Office](https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png)
+
+You can manually fly your drone using keys listed above (`WSAD`, `QE`, `Space/Ctrl`), enjoy!
+
+In next tutorial we will show you how to use Python API to control your drone.
