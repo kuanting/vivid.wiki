@@ -20,6 +20,8 @@ Press `Esc`, the Vivid menu will appear:
 
 ![VIVID Main Menu](https://github.com/kuanting/vivid/blob/master/images/vivid_menu.png)
 
+If you want to switch the screen mode from full screen to window mode, or vice versa, change `FullscreenMode`to 1 for full screen mode or 2 for window mode in `\VIVID\Saved\Config\WindowsNoEditor\GameUserSettings.ini`.
+
 The default port of Vivid Drone is `16612`. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at local folder. To change the API server port, one needs to add the following paragraph in the `settings.json`file
 
 ```
