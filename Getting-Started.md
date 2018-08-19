@@ -1,6 +1,6 @@
 In this tutorial we will show you how to select characters, scenes, and use VIVID API to perform deep reinforcement learning.
 
-First, download the latest binary file from [here](https://github.com/kuanting/vivid/tree/master/binaries), run the executable file `VIVID.exe`.
+First, download the latest binary file from [here](https://github.com/kuanting/vivid/tree/master/binaries), run the executable file `VIVID.exe` on Windows (Windows 7/10 is recommended ). A `UE4 Prerequisites Setup` process might be triggered if you do not have `DirectX End-User Runtimes`, just follow the instructions step by step to install it.
 
 VIVID supports four characters: AirSim Drone, Vivid Drone, Vivid Robot and AirSim Car. 
 ![Four Characters](https://github.com/kuanting/vivid/blob/master/images/four_characters.png)
