@@ -1,16 +1,23 @@
-In this tutorial we will show you how to use VIVID Python API to control your drone. Suppose you have selected a scene and Vivid Drone as your default vehicle:
+In this tutorial we will show you how to use VIVID Python API to control your drone. <br/>
+Suppose you have selected a scene and Vivid Drone as your vehicle:
 
-![Drone in Office](https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png)
+<p align="center">
+  <img width="460" src="https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png">
+</p>
 
-Let's do a random fly first. First make sure you have Python installed in your environment. Clone the vivid git into your local disk, and go to the `/deep_learning` folder, install Python RPC library:<br/>
-`pip install msgpack-rpc-python`
+Let's do a random fly first. First make sure you have Python installed in your environment. 
 
-then execute `random_fly.py`: <br/>
-`python random_fly.py`
+``` bash
+$ git clone https://github.com/kuanting/vivid.git
+$ cd deep_learning/
+$ pip install msgpack-rpc-python   ### install Python RPC library
+$ python random_fly.py
+```
 
 The drone will start to fly frenziedly.
-
-![Random Fly in Office](https://github.com/kuanting/vivid/blob/master/images/random_fly_in_office.gif)
+<p align="center">
+  <img src="https://github.com/kuanting/vivid/blob/master/images/random_fly_in_office.gif">
+</p>
 
 The source code of `random_fly.py` is listed below. First we use `VividClient` to connect to our environment:
 `client = VividClient(ip="127.0.0.1", port=16612)`
