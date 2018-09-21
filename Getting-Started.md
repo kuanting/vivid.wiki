@@ -1,4 +1,4 @@
-In this tutorial we will show you how to select characters, scenes, and use VIVID API to perform deep reinforcement learning.
+In this tutorial, we will show you how to select characters, scenes, and use VIVID API to perform deep reinforcement learning.
 
 First, download the latest binary file from [here](https://github.com/kuanting/vivid/tree/master/binaries), run the executable file `VIVID.exe` on Windows (Windows 7/10 is recommended ). A `UE4 Prerequisites Setup` process might be triggered if you do not have `DirectX End-User Runtimes`, just follow the instructions step by step to install it.
 
@@ -20,9 +20,9 @@ Press `Esc`, the Vivid menu will appear:
 
 ![VIVID Main Menu](https://github.com/kuanting/vivid/blob/master/images/vivid_menu.png)
 
-If you want to switch the screen mode from full screen to window mode, or vice versa, change `FullscreenMode`to 1 for full screen mode or 2 for window mode in `\VIVID\Saved\Config\WindowsNoEditor\GameUserSettings.ini`.
+If you want to switch the screen mode from full screen to window mode, or vice versa, change `FullscreenMode`to 1 for full-screen mode or 2 for window mode in `\VIVID\Saved\Config\WindowsNoEditor\GameUserSettings.ini`.
 
-The default port of Vivid Drone is `16612`. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at local folder. To change the API server port, one needs to add the following paragraph in the `settings.json`file
+The default port of Vivid Drone is `16612`. The port can be configured in `Config/settings.json`. Unlike AirSim, the setting file is saved at a local folder. To change the API server port, one needs to add the following paragraph in the `settings.json`file
 
 ```
 "VividDrone": {
@@ -30,7 +30,7 @@ The default port of Vivid Drone is `16612`. The port can be configured in `Confi
 }
 ```
 
-VIVID provides additional API for deep reinforcement learning:
+VIVID provides an additional API for deep reinforcement learning:
 
 |      | API Name       | Parameters                    | Description |
 |------|----------------|-------------------------------|-------------|
@@ -41,9 +41,9 @@ VIVID provides additional API for deep reinforcement learning:
 | bool | turnByDegree   | (float degree)                | Turn vehicle by degree on Yaw axis |  
 | bool | createMapObject| (int obj_type, float x, float y, float z) | Spawn a object at specific location. The objects are 0: chair, 1: table, 2: door, 3: dresser, 4: stairs |
 
-Let's select a scene by pressing a button on menu. Press the `Small Office` button and the environment will be loaded shortly:
+Let's select a scene by pressing a button on the menu. Press the `Small Office` button and the environment will be loaded shortly:
 ![Drone in Office](https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png)
 
 You can manually fly your drone using keys listed above (`WSAD`, `QE`, `Space/Ctrl`), enjoy!
 
-In next tutorial we will show you how to use Python API to control your drone.
+In the next tutorial, we will show you how to use Python API to control your drone.
