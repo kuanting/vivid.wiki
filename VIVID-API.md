@@ -1,19 +1,57 @@
-|**API Name**      | **Description** |
-|----------------|-------------|
-| isHit()          | Return **True** when the vehicle hits something |
-| resetLocation()  | Reset vehicle to the default spawn location in a map. |
-| getLocation()    | Get vehicle's current location.|
-| getRotation()    | Get vehicle's current direction.|
-| moveByDistance( **float** dx, **float** dy, **float** dz )| Move vehicle by specific distance (in centimeter) |
-| turnByDegree( **float** degree )| Turn vehicle by degree on Yaw axis |  
-| createMapObject( **int** obj_id, **float** x, **float** y, **float** z ) | Spawn an object at specific location.|
-| simGetImages( **ImageRequest** img_request_list )| Camera control. Return list of compressed png byte array.|
+## isHit()
+Return **True** when the vehicle hits something
 
-### isHit()
-### resetLocation()
-### getLocation()
-### getRotation()
-### moveByDistance( *float dx*, *float dy*, *float dz* )
-### turnByDegree( *float degree* )
-### createMapObject( *int obj_id*, *float x*, *float y*, *float z* )
-### simGetImages( *ImageRequest img_request_list* )
+**Return** <br/>
+boolean
+
+## resetLocation()
+Reset vehicle to the default spawn location in a map.
+
+**Return** <br/>
+boolean
+
+## getLocation()
+Get vehicle's current location.
+
+**Return** <br/>
+float: x, y, z
+
+## getRotation()
+Get vehicle's current direction.
+
+**Return** <br/>
+float: roll, yaw, pitch
+
+## moveByDistance( *float dx*, *float dy*, *float dz* )
+Move vehicle by specific distance (in centimeter).
+
+**Parameter** <br/>
+Move along axes in centimeter. <br/>
+
+**Return** <br/>
+void
+
+
+## turnByDegree( *float degree* )
+Turn vehicle by degree on Yaw axis.
+
+**Parameter** <br/>
+float: degree
+
+**Return** <br/>
+void
+
+## createMapObject( *int obj_type*, *float x*, *float y*, *float z* )
+Spawn an object at specific location (in centimeter).
+
+**Parameter** <br/>
+int: obj_type (**0**:chair **1**:table **2**: bookshelf **3**: door **4**: stair)<br/>
+float: x <br/>
+float: y <br/>
+float: z 
+
+**Return** <br/>
+void
+
+## simGetImages( *ImageRequest img_request_list* )
+Camera control. Return list of compressed png byte array.
