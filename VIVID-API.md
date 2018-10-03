@@ -54,4 +54,7 @@ float: z
 void
 
 ## simGetImages( *ImageRequest img_request_list* )
-Camera control. Return list of compressed png byte array.
+Camera control. 
+
+**Return** <br/> 
+list of compressed png byte array
