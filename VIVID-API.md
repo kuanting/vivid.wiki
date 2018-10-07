@@ -58,3 +58,15 @@ Camera control.
 
 **Return** <br/> 
 list of compressed png byte array
+
+## loadMap(int mapID)
+Return **True** when the map can be reloaded
+
+**Return** <br/>
+boolean
+
+## getMap()
+Return **['map1', 'map2', ...]**, the list of map names
+
+**Return** <br/>
+List of map names
