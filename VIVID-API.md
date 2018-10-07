@@ -65,7 +65,7 @@ Return **True** when the map can be reloaded
 **Return** <br/>
 boolean
 
-## getMap()
+## getMapNames()
 Return **['map1', 'map2', ...]**, the list of map names
 
 **Return** <br/>
