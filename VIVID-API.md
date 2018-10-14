@@ -16,6 +16,12 @@ Get vehicle's current location.
 **Return** <br/>
 float: x, y, z
 
+## setLocation(*float x*, *float y*, *float z*)
+Set vehicle's location.
+
+**Return** <br/>
+float: x, y, z
+
 ## getRotation()
 Get vehicle's current direction.
 
