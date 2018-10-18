@@ -30,16 +30,7 @@ The default port of Vivid Drone is `16612`. The port can be configured in `Confi
 }
 ```
 
-VIVID provides an additional API for deep reinforcement learning:
-
-|      | API Name       | Parameters                    | Description |
-|------|----------------|-------------------------------|-------------|
-| bool | isHit          |                               | Return if the vehicle has hit something |
-| void | resetLocation  |                               | Reset vehicle to the default spawn location in a map |
-| void | setLocation    | (float x, float y, float z)   | Set vehicle to specific location  |
-| bool | moveByDistance | (float dx, float dy, float dz)| Move vehicle by specific distance |
-| bool | turnByDegree   | (float degree)                | Turn vehicle by degree on Yaw axis |  
-| bool | createMapObject| (int obj_type, float x, float y, float z) | Spawn a object at specific location. The objects are 0: chair, 1: table, 2: door, 3: dresser, 4: stairs |
+VIVID provides additional APIs for deep reinforcement learning. Refer to [API reference](https://github.com/kuanting/vivid/wiki/VIVID-API) for detail information.
 
 Let's select a scene by pressing a button on the menu. Press the `Small Office` button and the environment will be loaded shortly:
 ![Drone in Office](https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png)
