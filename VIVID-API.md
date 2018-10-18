@@ -1,11 +1,13 @@
+We provide a python example that shows how to use VIVID API [here](https://github.com/kuanting/vivid/blob/master/python_example/VividClient.py).
+
 ## isHit()
-Return **True** when the vehicle hits something
+Return `True` when the vehicle collides with something.
 
 **Return** <br/>
 boolean
 
 ## resetLocation()
-Reset vehicle to the default spawn location in a map.
+Reset the vehicle to the default spawn point in a map.
 
 **Return** <br/>
 boolean
@@ -51,7 +53,7 @@ void
 Spawn an object at specific location (in centimeter).
 
 **Parameter** <br/>
-int: obj_type (**0**:chair **1**:table **2**: bookshelf **3**: door **4**: stair)<br/>
+int: obj_type (**-1**:fire **0**:chair **1**:table **2**: bookshelf **3**: door **4**: stair)<br/>
 float: x <br/>
 float: y <br/>
 float: z 
