@@ -30,7 +30,7 @@ The default port of Vivid Drone is `16612`. The port can be configured in `Confi
 }
 ```
 
-VIVID provides additional APIs for deep reinforcement learning. Refer to [API reference](https://github.com/kuanting/vivid/wiki/VIVID-API) for detail information.
+VIVID provides additional APIs for deep reinforcement learning. Refer to [API reference](https://github.com/kuanting/vivid/wiki/API-Reference) for detail information.
 
 Let's select a scene by pressing a button on the menu. Press the `Small Office` button and the environment will be loaded shortly:
 ![Drone in Office](https://github.com/kuanting/vivid/blob/master/images/drone_in_office.png)
