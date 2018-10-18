@@ -71,7 +71,8 @@ Camera control.
 > list of compressed png byte array
 
 ## loadMap(int map_id)
-Return `True` when the map can be reloaded.
+Return `True` when the map can be reloaded. <br/>
+
 **Note:** The client will be disconnected and need to reconnect back after the new map is reloaded.
 
 > **Parameter** <br/>
