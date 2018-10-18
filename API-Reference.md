@@ -57,17 +57,17 @@ Turn vehicle by degree on yaw axis. Return `True` when success.
 ## createMapObject( *int obj_type*, *float x*, *float y*, *float z* )
 Spawn an object at specific location. Return `True` when success.
 
-> **Parameter** <br/>
+> **Parameters** <br/>
 > `obj_type`:   **-1**: fire, **0**: chair, **1**: table, **2**: bookshelf, **3**: door, **4**: stair <br/>
 > `x, y, z`: target location (in centimeter) <br/>
 
-> **Return** <br/>
+> **Returns** <br/>
 > boolean
 
 ## simGetImages( *ImageRequest img_request_list* )
 Camera control. 
 
-> **Return** <br/> 
+> **Returns** <br/> 
 > list of compressed png byte array
 
 ## loadMap(int map_id)
@@ -75,14 +75,14 @@ Return `True` when the map can be reloaded. <br/>
 
 **Note:** The client will be disconnected and need to reconnect back after the new map is reloaded.
 
-> **Parameter** <br/>
+> **Parameters** <br/>
 > `map_id`:  the index of the list obtained by `getMapNames()` <br/>
 
-> **Return** <br/>
+> **Returns** <br/>
 > boolean
 
 ## getMapNames()
 Return **['map_0', 'map_1', ...]**, the list of map names
 
-> **Return** <br/>
+> **Returns** <br/>
 > list of string
