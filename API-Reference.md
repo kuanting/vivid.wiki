@@ -64,7 +64,7 @@ Spawn an object at the specified location. Return `True` when success.
 > boolean
 
 ## simGetImages( *ImageRequest img_request_list* )
-Camera control. 
+Camera control. Refer to [Tutorial 01: Capture Screens](https://github.com/kuanting/vivid/wiki/Tutorial-01:-Capture-Screens) for detail information.
 
 > **Returns** <br/> 
 > list of compressed png byte array
