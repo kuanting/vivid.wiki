@@ -9,8 +9,7 @@ Return `True` when the vehicle collides with something.
 > boolean
 
 ## resetLocation()
-Reset the vehicle to the default spawn point in a map.
-The spawn point can be set by `setLocation(x, y, z)`.
+Reset the location of the vehicle to the default spawn point set by setLocation(x, y, z) in a map.
 
 > **Returns** <br/>
 > void
@@ -37,10 +36,10 @@ Get vehicle's current direction.
 > list of float: [roll, yaw, pitch]
 
 ## moveByDistance( *float dx*, *float dy*, *float dz* )
-Move vehicle by specific distance. Return `True` when success.
+Move the vehicle by specify distance. Return `True` when success.
 
 > **Parameters** <br/>
-> `dx, dy, dz`: distance to move along each axes (in centimeter) <br/>
+> `dx, dy, dz`: distances to move along corresponding axes (in centimeter) <br/>
 
 > **Returns** <br/>
 > boolean
@@ -55,7 +54,7 @@ Turn vehicle by degree on yaw axis. Return `True` when success.
 > boolean
 
 ## createMapObject( *int obj_type*, *float x*, *float y*, *float z* )
-Spawn an object at specific location. Return `True` when success.
+Spawn an object at the specified location. Return `True` when success.
 
 > **Parameters** <br/>
 > `obj_type`:   **-1**: fire, **0**: chair, **1**: table, **2**: bookshelf, **3**: door, **4**: stair <br/>
