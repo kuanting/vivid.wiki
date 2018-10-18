@@ -19,10 +19,10 @@ The drone will start to fly frenziedly.
   <img src="https://github.com/kuanting/vivid/blob/master/images/random_fly_in_office.gif">
 </p>
 
-The source code of `random_fly.py` is listed below. First we use `VividClient` to connect to our environment:
+The source code of `random_fly.py` is provided below. First we use `VividClient` to connect to our environment:
 `client = VividClient(ip="127.0.0.1", port=16612)`
 
-Then we use `moveByDistance()` fly our drone, `isHit()` to check if the drone has hit an obstacle, and `turnByDegree()` to make random turns when we hit an obstacle.
+Then we use `moveByDistance()` to fly our drone, `isHit()` to check if the drone has hit an obstacle, and `turnByDegree()` to make random turns when we hit an obstacle.
 
 ## Python Example
 The python example is provided [here](https://github.com/kuanting/vivid/tree/master/python_example/00_random_fly).
