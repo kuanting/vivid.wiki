@@ -1,6 +1,7 @@
 We provide a python client that shows how to use VIVID API [here](https://github.com/kuanting/vivid/blob/master/python_example/VividClient.py).
 
-**Note:** Each function call that will change the environment state should add a short delay after the function returns to prevent unpredictable behavior.
+**Note:**
+To prevent unpredictable behavior, a short delay must be included after calling environment state changing functions.
 
 ## isHit()
 Return `True` when the vehicle collides with something.
@@ -39,7 +40,7 @@ Get vehicle's current direction.
 Move the vehicle by specify distance. Return `True` when success.
 
 > **Parameters** <br/>
-> `dx, dy, dz`: distances to move along corresponding axes (in centimeter) <br/>
+> `dx, dy, dz`: distances to move along corresponding axes (in centimeter). Note that the coordinate is egocentric. <br/>
 
 > **Returns** <br/>
 > boolean
